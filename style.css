@@ -1,19 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap');
 
 /* ================= CSS Variables ================= */
 :root {
-    --primary: #00ffc8;
-    --secondary: #64c8ff;
-    --accent: #ff006e;
-    --dark-bg: #0a0e27;
-    --card-bg: rgba(0, 255, 200, 0.08);
-    --border: rgba(0, 255, 200, 0.2);
+    --primary: #2563eb;
+    --secondary: #1e40af;
+    --accent: #0891b2;
+    --dark-bg: #0f172a;
+    --card-bg: rgba(37, 99, 235, 0.08);
+    --border: rgba(37, 99, 235, 0.2);
     --text-primary: #ffffff;
     --text-secondary: rgba(255, 255, 255, 0.7);
     --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    --shadow-md: 0 8px 32px rgba(0, 255, 200, 0.1);
-    --shadow-lg: 0 20px 60px rgba(0, 255, 200, 0.15);
-    --glow: 0 0 20px rgba(0, 255, 200, 0.4);
+    --shadow-md: 0 10px 30px rgba(37, 99, 235, 0.1);
+    --shadow-lg: 0 25px 50px rgba(37, 99, 235, 0.15);
+    --glow: 0 0 25px rgba(37, 99, 235, 0.5);
 }
 
 /* ================= Global Styles ================= */
@@ -29,8 +29,8 @@ html {
 }
 
 body {
-    font-family: 'Poppins', sans-serif;
-    background: linear-gradient(135deg, #0a0e27 0%, #1a0a3a 50%, #0f1929 100%);
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #0f172a 0%, #1a2a47 50%, #0f172a 100%);
     color: var(--text-primary);
     line-height: 1.6;
     min-height: 100vh;
@@ -47,11 +47,11 @@ body::before {
     width: 100%;
     height: 100%;
     background: 
-        radial-gradient(circle at 20% 50%, rgba(0, 255, 200, 0.1) 0%, transparent 50%),
-        radial-gradient(circle at 80% 80%, rgba(100, 200, 255, 0.1) 0%, transparent 50%);
+        radial-gradient(circle at 20% 50%, rgba(37, 99, 235, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(8, 145, 178, 0.08) 0%, transparent 50%);
     pointer-events: none;
     z-index: -1;
-    animation: bgShift 15s ease infinite;
+    animation: bgShift 20s ease infinite;
 }
 
 @keyframes bgShift {
@@ -78,8 +78,8 @@ section {
     top: 0;
     left: 0;
     width: 100%;
-    background: rgba(10, 14, 39, 0.8);
-    backdrop-filter: blur(10px);
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border);
     z-index: 100;
     padding: 1rem 0;
@@ -89,7 +89,7 @@ section {
 
 .header.scrolled {
     padding: 0.5rem 0;
-    background: rgba(10, 14, 39, 0.95);
+    background: rgba(15, 23, 42, 0.95);
     box-shadow: var(--shadow-lg);
 }
 
@@ -186,12 +186,13 @@ section {
     font-weight: 800;
     line-height: 1.2;
     margin-bottom: 1rem;
+    font-family: 'Playfair Display', serif;
     background: linear-gradient(135deg, var(--primary), var(--secondary), var(--primary));
     background-size: 200% 200%;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
-    animation: gradientShift 3s ease infinite;
+    animation: gradientShift 4s ease infinite;
 }
 
 @keyframes gradientShift {
@@ -277,7 +278,7 @@ section {
 
 .btn-primary {
     background: linear-gradient(135deg, var(--primary), var(--secondary));
-    color: var(--dark-bg);
+    color: #fff;
     box-shadow: var(--shadow-md);
 }
 
@@ -294,7 +295,7 @@ section {
 
 .btn-secondary:hover {
     background: var(--primary);
-    color: var(--dark-bg);
+    color: #181010;
     box-shadow: var(--shadow-lg);
 }
 
@@ -313,7 +314,7 @@ section {
     width: 50px;
     height: 50px;
     border-radius: 50%;
-    background: rgba(0, 255, 200, 0.1);
+    background: rgba(99, 102, 241, 0.1);
     border: 2px solid var(--border);
     color: var(--primary);
     transition: all var(--transition);
@@ -321,8 +322,8 @@ section {
 }
 
 .social-links li a:hover {
-    background: var(--primary);
-    color: var(--dark-bg);
+    background: var(--primary); 
+    color: #fa0202;
     transform: translateY(-5px);
     box-shadow: var(--glow);
     border-color: var(--primary);
@@ -466,6 +467,7 @@ section {
     cursor: pointer;
     position: relative;
     overflow: hidden;
+    backdrop-filter: blur(10px);
 }
 
 .skill-card::before {
@@ -475,14 +477,14 @@ section {
     left: -100%;
     width: 100%;
     height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(0, 255, 200, 0.1), transparent);
+    background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.15), transparent);
     transition: left var(--transition);
 }
 
 .skill-card:hover {
     border-color: var(--primary);
-    background: rgba(0, 255, 200, 0.12);
-    box-shadow: var(--shadow-lg), inset 0 0 20px rgba(0, 255, 200, 0.1);
+    background: rgba(99, 102, 241, 0.12);
+    box-shadow: var(--shadow-lg), inset 0 0 20px rgba(99, 102, 241, 0.1);
     transform: translateY(-10px);
 }
 
@@ -520,7 +522,7 @@ section {
 .skill-list li {
     padding: 0.7rem 0;
     color: var(--text-secondary);
-    border-bottom: 1px solid rgba(0, 255, 200, 0.1);
+    border-bottom: 1px solid rgba(99, 102, 241, 0.1);
     transition: all var(--transition);
     display: flex;
     align-items: center;
@@ -589,12 +591,12 @@ section {
     height: 20px;
     background: linear-gradient(135deg, var(--primary), var(--secondary));
     border-radius: 50%;
-    border: 3px solid var(--dark-bg);
-    box-shadow: 0 0 15px rgba(0, 255, 200, 0.4);
+    border: 3px solid #0f172a;
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.4);
 }
 
 .timeline-content {
-    background: rgba(0, 255, 200, 0.08);
+    background: rgba(99, 102, 241, 0.08);
     border: 1px solid var(--border);
     border-radius: 10px;
     padding: 1.5rem;
@@ -603,7 +605,7 @@ section {
 
 .timeline-item:hover .timeline-content {
     border-color: var(--primary);
-    background: rgba(0, 255, 200, 0.12);
+    background: rgba(99, 102, 241, 0.12);
     box-shadow: var(--shadow-md);
     transform: translateX(10px);
 }
@@ -660,7 +662,7 @@ section {
     display: flex;
     gap: 1.5rem;
     padding: 1.5rem;
-    background: rgba(0, 255, 200, 0.08);
+    background: rgba(99, 102, 241, 0.08);
     border: 1px solid var(--border);
     border-radius: 10px;
     transition: all var(--transition);
@@ -668,7 +670,7 @@ section {
 
 .detail-item:hover {
     border-color: var(--primary);
-    background: rgba(0, 255, 200, 0.12);
+    background: rgba(99, 102, 241, 0.12);
     transform: translateX(10px);
 }
 
@@ -710,12 +712,12 @@ section {
 
 .contact-form input,
 .contact-form textarea {
-    background: rgba(0, 255, 200, 0.08);
+    background: rgba(99, 102, 241, 0.08);
     border: 1px solid var(--border);
     border-radius: 8px;
     padding: 12px 16px;
     color: var(--text-primary);
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Inter', sans-serif;
     transition: all var(--transition);
     font-size: 1rem;
 }
@@ -728,8 +730,8 @@ section {
 .contact-form input:focus,
 .contact-form textarea:focus {
     border-color: var(--primary);
-    background: rgba(0, 255, 200, 0.12);
-    box-shadow: 0 0 15px rgba(0, 255, 200, 0.2);
+    background: rgba(99, 102, 241, 0.12);
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.2);
 }
 
 .contact-form textarea {
@@ -745,7 +747,7 @@ section {
 
 /* ================= Footer ================= */
 .footer {
-    background: rgba(10, 14, 39, 0.95);
+    background: rgba(15, 23, 42, 0.95);
     border-top: 1px solid var(--border);
     padding: 3rem 0;
     margin-top: 2rem;
@@ -776,7 +778,7 @@ section {
     height: 50px;
     border-radius: 50%;
     background: linear-gradient(135deg, var(--primary), var(--secondary));
-    color: var(--dark-bg);
+    color: #fff;
     font-size: 1.5rem;
     cursor: pointer;
     transition: all var(--transition);
@@ -898,7 +900,7 @@ figure {
 }
 
 ::-webkit-scrollbar-track {
-    background: rgba(0, 255, 200, 0.05);
+    background: rgba(99, 102, 241, 0.05);
 }
 
 ::-webkit-scrollbar-thumb {
@@ -909,7 +911,7 @@ figure {
 
 ::-webkit-scrollbar-thumb:hover {
     background: linear-gradient(135deg, var(--secondary), var(--primary));
-    box-shadow: 0 0 15px rgba(0, 255, 200, 0.4);
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.4);
 }
 
 /* ================= Animations ================= */
